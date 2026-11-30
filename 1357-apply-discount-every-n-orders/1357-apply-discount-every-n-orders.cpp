@@ -15,15 +15,15 @@ public:
     double getBill(vector<int> product, vector<int> amount) {
         ct++;
         int r = amount.size();
-        double sumOfCus =0;
+        double tot =0;
         for(int i=0;i<r;i++){
             auto it = mp[product[i]];
-            sumOfCus +=it*amount[i];
+            tot +=it*amount[i];
         }
         if(ct % n==0){
-            sumOfCus =sumOfCus * ((100.0-discount)/100.0);
+            tot =tot * ((100.0-discount)/100.0);
         }
-        return sumOfCus;
+        return tot;
     }
 };
 
