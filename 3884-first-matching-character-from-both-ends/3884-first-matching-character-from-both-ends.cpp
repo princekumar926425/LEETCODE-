@@ -2,10 +2,14 @@ class Solution {
 public:
     int firstMatchingIndex(string s) {
         int n=s.size();
-        for(int i=0;i<n;i++){
-            if(s[i]==s[n-i-1]){
-                return i;
+        int left=0;
+        int right=n-1;
+        while(left<=right){
+            if(s[left]==s[right]){
+                return left;
             }
+            left++;
+            right--;
         }
         return -1;
         
