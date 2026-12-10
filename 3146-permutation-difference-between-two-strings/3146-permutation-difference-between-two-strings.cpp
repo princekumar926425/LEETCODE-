@@ -1,8 +1,8 @@
 class Solution {
 public:
     int findPermutationDifference(string s, string t) {
-        int  sum=0;
-        unordered_map<char,int>mp;
+        int sum=0;
+        unordered_map<int,int>mp;
         for(int i=0;i<t.size();i++){
             mp[t[i]]=i;
         }
@@ -10,7 +10,5 @@ public:
             sum+=abs(i-mp[s[i]]);
         }
         return sum;
-
-        
     }
 };
