@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/princekumar926425/LEETCODE-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/princekumar926425/LEETCODE-/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/princekumar926425/LEETCODE-/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/princekumar926425/LEETCODE-/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/princekumar926425/LEETCODE-/tree/master/0134-gas-station) |
 | [0217-contains-duplicate](https://github.com/princekumar926425/LEETCODE-/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/princekumar926425/LEETCODE-/tree/master/0238-product-of-array-except-self) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/princekumar926425/LEETCODE-/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/princekumar926425/LEETCODE-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/princekumar926425/LEETCODE-/tree/master/0012-integer-to-roman) |
+| [0128-longest-consecutive-sequence](https://github.com/princekumar926425/LEETCODE-/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/princekumar926425/LEETCODE-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/princekumar926425/LEETCODE-/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/princekumar926425/LEETCODE-/tree/master/0264-ugly-number-ii) |
@@ -656,4 +658,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/princekumar926425/LEETCODE-/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/princekumar926425/LEETCODE-/tree/master/0181-employees-earning-more-than-their-managers) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/princekumar926425/LEETCODE-/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
