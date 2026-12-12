@@ -1,21 +1,8 @@
 class Solution {
 public:
-    typedef long long ll;
     long long maxProduct(vector<int>& nums) {
-        ll n = nums.size();
-        ll largest = 0;
-        ll largest1 = 0; 
+        sort(nums.begin(),nums.end(),[](int a,int b){ return abs(a)>abs(b);});
+        return 100000LL*abs(nums[0])*abs(nums[1]);
         
-        for (int i = 0; i < n; i++) {
-            ll val = abs((ll)nums[i]);
-            if (val>largest) {
-                largest1 = largest; 
-                largest = val;
-            }
-            else if (val>largest1) {
-                largest1 = val;
-            }
-        }
-        return largest * largest1 * 100000LL;
     }
 };
