@@ -11,6 +11,7 @@
  */
 class Solution {
 public:
+//using bfs
     int maxDepth(TreeNode* root) {
         if(root==NULL){
             return 0;
