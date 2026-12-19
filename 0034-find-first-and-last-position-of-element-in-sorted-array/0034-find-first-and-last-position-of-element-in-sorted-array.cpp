@@ -1,42 +1,47 @@
 class Solution {
 public:
-    int findFirst(vector<int>& nums, int target) {
-        int start = 0, end = nums.size() - 1;
-        int first = -1;
-        while (start <= end) {
-            int mid = start + (end - start) / 2;
-            if (nums[mid] == target) {
-                first = mid;     // Index save karo (value nahi)
-                end = mid - 1;   // Aur pehle wala index dhoondhne left jao
-            } else if (nums[mid] < target) {
-                start = mid + 1;
+    int findfirst(vector<int>& nums, int target) {
+        int n = nums.size();
+        int s = 0;
+        int e = n - 1;
+        int ans = -1;
+        while (s <= e) {
+            int m = s + (e - s) / 2;
+            if (nums[m] == target) {
+                ans = m;
+                e = m - 1;
+            } else if (nums[m] < target) {
+                s = m + 1;
             } else {
-                end = mid - 1;
+                e = m - 1;
             }
         }
-        return first;
+        return ans;
     }
 
-    int findLast(vector<int>& nums, int target) {
-        int start = 0, end = nums.size() - 1;
-        int last = -1;
-        while (start <= end) {
-            int mid = start + (end - start) / 2;
-            if (nums[mid] == target) {
-                last = mid;      // Index save karo
-                start = mid + 1; // Aur aage wala index dhoondhne right jao
-            } else if (nums[mid] < target) {
-                start = mid + 1;
+    int findlast(vector<int>& nums, int target) {
+        int n = nums.size();
+        int s = 0;
+        int e = n - 1;
+        int ans = -1;
+        while (s <= e) {
+            int m = s + (e - s) / 2;
+            if (nums[m] == target) {
+                ans = m;
+                s = m + 1;
+            } else if (nums[m] < target) {
+                s = m + 1;
             } else {
-                end = mid - 1;
+                e = m - 1;
             }
         }
-        return last;
+        return ans;
     }
 
     vector<int> searchRange(vector<int>& nums, int target) {
-        int first = findFirst(nums, target);
-        int last = findLast(nums, target);
-        return {first, last};
+        int first = findfirst(nums, target);
+        if (first == -1) return {-1, -1};
+        int second = findlast(nums, target);
+        return {first, second};
     }
 };
