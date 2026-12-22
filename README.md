@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/princekumar926425/LEETCODE-/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/princekumar926425/LEETCODE-/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/princekumar926425/LEETCODE-/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/princekumar926425/LEETCODE-/tree/master/0992-subarrays-with-k-different-integers) |
 | [1002-find-common-characters](https://github.com/princekumar926425/LEETCODE-/tree/master/1002-find-common-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/princekumar926425/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/princekumar926425/LEETCODE-/tree/master/0853-car-fleet) |
 | [0905-sort-array-by-parity](https://github.com/princekumar926425/LEETCODE-/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/princekumar926425/LEETCODE-/tree/master/0922-sort-array-by-parity-ii) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1094-car-pooling](https://github.com/princekumar926425/LEETCODE-/tree/master/1094-car-pooling) |
 | [1329-sort-the-matrix-diagonally](https://github.com/princekumar926425/LEETCODE-/tree/master/1329-sort-the-matrix-diagonally) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/princekumar926425/LEETCODE-/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -708,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/princekumar926425/LEETCODE-/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1609-even-odd-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/princekumar926425/LEETCODE-/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
@@ -725,6 +728,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/princekumar926425/LEETCODE-/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -742,6 +746,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/princekumar926425/LEETCODE-/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1609-even-odd-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/princekumar926425/LEETCODE-/tree/master/2236-root-equals-sum-of-children) |
 ## Breadth-First Search
@@ -755,6 +760,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/princekumar926425/LEETCODE-/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/princekumar926425/LEETCODE-/tree/master/0404-sum-of-left-leaves) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1609-even-odd-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/1609-even-odd-tree) |
 ## DP on Trees
 |  |
