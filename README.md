@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/princekumar926425/LEETCODE-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/princekumar926425/LEETCODE-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3810-minimum-operations-to-reach-target-array](https://github.com/princekumar926425/LEETCODE-/tree/master/3810-minimum-operations-to-reach-target-array) |
+| [3842-toggle-light-bulbs](https://github.com/princekumar926425/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/princekumar926425/LEETCODE-/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/princekumar926425/LEETCODE-/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3810-minimum-operations-to-reach-target-array](https://github.com/princekumar926425/LEETCODE-/tree/master/3810-minimum-operations-to-reach-target-array) |
+| [3842-toggle-light-bulbs](https://github.com/princekumar926425/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/princekumar926425/LEETCODE-/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/princekumar926425/LEETCODE-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/princekumar926425/LEETCODE-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/princekumar926425/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -383,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/princekumar926425/LEETCODE-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3360-stone-removal-game](https://github.com/princekumar926425/LEETCODE-/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/princekumar926425/LEETCODE-/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/princekumar926425/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
