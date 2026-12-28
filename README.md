@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/princekumar926425/LEETCODE-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3810-minimum-operations-to-reach-target-array](https://github.com/princekumar926425/LEETCODE-/tree/master/3810-minimum-operations-to-reach-target-array) |
 | [3842-toggle-light-bulbs](https://github.com/princekumar926425/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/princekumar926425/LEETCODE-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -455,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2681-power-of-heroes](https://github.com/princekumar926425/LEETCODE-/tree/master/2681-power-of-heroes) |
 | [2848-points-that-intersect-with-cars](https://github.com/princekumar926425/LEETCODE-/tree/master/2848-points-that-intersect-with-cars) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/princekumar926425/LEETCODE-/tree/master/3427-sum-of-variable-length-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/princekumar926425/LEETCODE-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
