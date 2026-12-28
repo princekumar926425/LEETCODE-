@@ -729,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/princekumar926425/LEETCODE-/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/princekumar926425/LEETCODE-/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0543-diameter-of-binary-tree) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [1609-even-odd-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/1609-even-odd-tree) |
@@ -752,6 +753,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/princekumar926425/LEETCODE-/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/princekumar926425/LEETCODE-/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0543-diameter-of-binary-tree) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/2415-reverse-odd-levels-of-binary-tree) |
@@ -794,6 +796,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/princekumar926425/LEETCODE-/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/princekumar926425/LEETCODE-/tree/master/0513-find-bottom-left-tree-value) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [1609-even-odd-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/1609-even-odd-tree) |
