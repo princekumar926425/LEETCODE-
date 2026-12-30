@@ -11,13 +11,13 @@
  */
 class Solution {
 public:
-
-    pair<int,int>solve(TreeNode*root,int&result){
+  int result=0;
+    pair<int,int>solve(TreeNode*root){
         if(root==NULL){
             return{0,0};//sum-0,cnt-0 start
         }
-        auto p1=solve(root->left,result);
-        auto p2=solve(root->right,result);
+        auto p1=solve(root->left);
+        auto p2=solve(root->right);
         int totlsum=p1.first+p2.first+root->val;
         int totlcnt=p1.second+p2.second+1;
         //given cond avg==node
@@ -28,8 +28,8 @@ public:
         return{totlsum,totlcnt};
     }
     int averageOfSubtree(TreeNode* root) {
-        int result=0;
-        solve(root,result);
+         result=0;
+        solve(root);
         return result;
     }
 };
