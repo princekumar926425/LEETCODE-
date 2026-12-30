@@ -11,31 +11,25 @@
  */
 class Solution {
 public:
-    int findsum(TreeNode*root,int &cnt){
-         if(root==NULL){
-            return 0;
-         }
-         cnt++;
-         int leftsum=findsum(root->left,cnt);
-         int rightsum=findsum(root->right,cnt);
-         return root->val+leftsum+rightsum;
-        }
-    int solve(TreeNode*root){
+
+    pair<int,int>solve(TreeNode*root,int&result){
         if(root==NULL){
-            return 0;
+            return{0,0};//sum-0,cnt-0 start
         }
-        int cnt=0;
-        int sum=findsum(root,cnt);
-         int ans=0;
-         if(sum/cnt==root->val){
-            ans++;
-         }
-         return ans+solve(root->left)+solve(root->right);
-       
-       
+        auto p1=solve(root->left,result);
+        auto p2=solve(root->right,result);
+        int totlsum=p1.first+p2.first+root->val;
+        int totlcnt=p1.second+p2.second+1;
+        //given cond avg==node
+        int avg=totlsum/totlcnt;
+        if(avg==root->val){
+            result++;
+        }
+        return{totlsum,totlcnt};
     }
     int averageOfSubtree(TreeNode* root) {
-        return solve(root);
-
+        int result=0;
+        solve(root,result);
+        return result;
     }
 };
