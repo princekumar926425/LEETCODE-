@@ -11,19 +11,18 @@
  */
 class Solution {
 public:
-     void prince(TreeNode* root,vector<int>&ans){
-        //preorder NLR
-        if(root==NULL){
-            return;
-        }
-        ans.push_back(root->val);
-        prince(root->left,ans);
-        prince(root->right,ans);
-     }
+   //aplly dfs NLR
+   void solve(TreeNode*root,vector<int>&ans){
+      if(root==NULL){
+        return ;
+      }
+      ans.push_back(root->val);
+      solve(root->left,ans);
+      solve(root->right,ans);
+   }
     vector<int> preorderTraversal(TreeNode* root) {
         vector<int>ans;
-        prince(root,ans);
+        solve(root,ans);
         return ans;
-        
     }
 };
