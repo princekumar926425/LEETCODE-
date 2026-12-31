@@ -16,7 +16,7 @@ public:
         if(root==NULL){
             return 0;
         }
-        int ans=0;
+        int dept=0;
         queue<TreeNode*>q;
         q.push(root);
         while(!q.empty()){
@@ -31,8 +31,8 @@ public:
                     q.push(curr->right);
                 }
             }
-            ans++;
+            dept++;
         }
-        return ans;
+        return dept;
     }
 };
