@@ -11,19 +11,30 @@
  */
 class Solution {
 public:
-//aplly dfs lNR
-void solve(TreeNode*root,vector<int>&ans){
-    if(root==NULL){
-        return;
-    }
-    solve(root->left,ans);
-    ans.push_back(root->val);
-    solve(root->right,ans);
-}
     vector<int> inorderTraversal(TreeNode* root) {
+        stack<TreeNode*>st;
+        TreeNode*node=root;
         vector<int>ans;
-        solve(root,ans);
+        while(true){
+            //agar node null nhi hai
+            if(node!=NULL){
+                st.push(node);
+                node=node->left;
+            }
+                else{
+                    //agar nullll hai to
+                 if(st.empty()==true)
+                    break;
+                 
+                 node=st.top();
+                 st.pop();
+                 ans.push_back(node->val);
+                 node=node->right;
+
+              
+            }
+        }
         return ans;
-        
+
     }
 };
