@@ -11,38 +11,27 @@
  */
 class FindElements {
 public:
-unordered_map<int,int>mp;
+unordered_set<int>st;
+void dfs(TreeNode*root,int x){
+    if(root==NULL){
+        return;
+    }
+    st.insert(x);
+    dfs(root->left,2*x+1);
+    dfs(root->right,2*x+2);
 
+}
     FindElements(TreeNode* root) {
-        if(root==NULL){
-            return;
-        }
-        queue<pair<TreeNode*,int>>q;
-        q.push({root,0});
-        while(!q.empty()){
-            auto temp=q.front();
-            q.pop();
-             TreeNode*curr=temp.first;
-             int x=temp.second;
-             mp[x]=1;//value ko insert kkarne ke liye
-
-            if(curr->left!=NULL){
-                q.push({curr->left,2*x+1});
-            }
-            if(curr->right!=NULL){
-                q.push({curr->right,2*x+2});
-            }
-        }
+      dfs(root,0);  
     }
     
     bool find(int target) {
-        if(mp.find(target)!=mp.end()){
+        if(st.find(target)!=st.end()){
             return true;
         }
         else{
             return false;
         }
-        
     }
 };
 
