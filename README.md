@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/princekumar926425/LEETCODE-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/princekumar926425/LEETCODE-/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/princekumar926425/LEETCODE-/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/princekumar926425/LEETCODE-/tree/master/0278-first-bad-version) |
 | [0456-132-pattern](https://github.com/princekumar926425/LEETCODE-/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/princekumar926425/LEETCODE-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/princekumar926425/LEETCODE-/tree/master/0658-find-k-closest-elements) |
@@ -867,4 +868,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/princekumar926425/LEETCODE-/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/princekumar926425/LEETCODE-/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/princekumar926425/LEETCODE-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/princekumar926425/LEETCODE-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
