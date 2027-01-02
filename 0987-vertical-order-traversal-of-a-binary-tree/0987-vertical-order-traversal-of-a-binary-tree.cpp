@@ -1,36 +1,42 @@
 class Solution {
 public:
     vector<vector<int>> verticalTraversal(TreeNode* root) {
-      map<int, map<int, multiset<int>>> nodes;
-        queue<pair<TreeNode*,pair<int,int>>>q;
-        vector<vector<int>>ans;
-        if(root==NULL){
+        map<int, map<int, multiset<int>>> mp;
+        queue<pair<TreeNode*, pair<int, int>>> q;
+        vector<vector<int>> ans;
+        
+        if (root == NULL) {
             return ans;
         }
-       q.push(make_pair(root, make_pair(0, 0)));
-        while(!q.empty()){
-         pair<TreeNode*, pair<int, int>> temp = q.front();
+        
+        q.push(make_pair(root, make_pair(0, 0)));
+        
+        while (!q.empty()) {
+            pair<TreeNode*, pair<int, int>> temp = q.front();
             q.pop();
-        TreeNode*curr=temp.first;
-        int hd=temp.second.first;
-        int lvl=temp.second.second;
-        nodes[hd][lvl].insert(curr->val);
-        if(curr->left!=NULL){
-            q.push(make_pair(curr->left,make_pair(hd-1,lvl+1)));
+            
+            TreeNode* curr = temp.first;
+            int hz = temp.second.first;
+            int lvl = temp.second.second;
+            
+            mp[hz][lvl].insert(curr->val);
+            
+            if (curr->left != NULL) {
+                q.push(make_pair(curr->left, make_pair(hz - 1, lvl + 1)));
+            }
+            if (curr->right != NULL) {
+                q.push(make_pair(curr->right, make_pair(hz + 1, lvl + 1)));
+            }
         }
-        if(curr->right!=NULL){
-            q.push(make_pair(curr->right,make_pair(hd+1,lvl+1)));
-        }
-
-        }
-        for (auto& i : nodes) {
-            vector<int> col;
-            for (auto& j : i.second) {
+        
+        for (auto i : mp) {
+            vector<int> final;
+            for (auto j : i.second) {
                 for (auto k : j.second) {
-                    col.push_back(k);
+                    final.push_back(k);
                 }
             }
-            ans.push_back(col);
+            ans.push_back(final);
         }
         
         return ans;
